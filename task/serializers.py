@@ -1,5 +1,5 @@
 from rest_framework import serializers
-from .models import Task, Catagory, Priority
+from .models import Task, Category, Priority, Status
 
 class TaskSerializer(serializers.ModelSerializer):
     class Meta:
@@ -8,9 +8,13 @@ class TaskSerializer(serializers.ModelSerializer):
 
 class CategorySerializer(serializers.ModelSerializer):
     class Meta:
-        model = Catagory
+        model = Category
         fields = '__all__'
 class PrioritySerializer(serializers.ModelSerializer):
     class Meta:
         model = Priority
+        fields = '__all__'
+class StatusSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Status
         fields = '__all__'

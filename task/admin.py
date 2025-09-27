@@ -1,6 +1,8 @@
 from django.contrib import admin
-from .models import Task, Catagory, Priority
+from .models import Task, Category, Priority, Status
 
 admin.site.register(Task)
-admin.site.register(Catagory)
+admin.site.register(Category)
 admin.site.register(Priority)
+admin.site.register(Status)
+
